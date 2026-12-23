@@ -1,5 +1,7 @@
 # QueryShield — Extension navigateur (Manifest V3 v2)
 
+[![PayPal](https://img.shields.io/badge/PayPal-buy%20me%20a%20coffee-00457C?logo=paypal&logoColor=white)](https://paypal.me/zelao77)
+
 Extension **Chrome / Edge / Firefox 128+** qui branche QueryShield directement
 dans le navigateur : analyse **zéro-clic** de chaque page visitée, détection
 des **formulaires de harvesting**, **blocage actif** des sites de phishing, et
@@ -115,3 +117,9 @@ Firefox : `about:debugging#/runtime/this-firefox` → *Ce Firefox* →
 - Les permissions larges (`<all_urls>`, `declarativeNetRequestWithHostAccess`)
   nécessitent une justification détaillée au moment de la soumission —
   le README et le code montrent un usage strictement défensif.
+
+---
+
+## ☕ Buy me a coffee / Offrir un café
+
+Mes outils sont gratuits et open source. Si l'un d'eux vous a fait gagner du temps, vous pouvez m'offrir un café via [paypal.me/zelao77](https://paypal.me/zelao77) — c'est optionnel, et ça fait toujours plaisir.
